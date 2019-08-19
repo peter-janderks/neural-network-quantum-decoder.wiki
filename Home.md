@@ -8,8 +8,11 @@ Papers:
 Code & Paper:
 
 [Deep neural decoders for near term fault-tolerant experiments](https://arxiv.org/pdf/1802.06441v1)
+
 [code](https://github.com/pooya-git/DeepNeuralDecoder)
+
 [Neural network decoder for topological color codes with circuit level noise](https://arxiv.org/abs/1804.02926v1)
+
 [code](https://github.com/baireuthe/neural_network_decoder)
 
 Advice:
