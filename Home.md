@@ -23,7 +23,7 @@ Code & Paper:
 
 [code](https://github.com/baireuthe/neural_network_decoder)
 
-##Advice:
+## Advice:
 [writing](http://michaelnielsen.org/blog/six-rules-for-rewriting/)
 
 [writing](https://github.com/mnielsen/notes-on-writing/blob/master/notes_on_writing.md)
