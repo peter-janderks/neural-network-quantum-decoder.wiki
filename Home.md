@@ -17,4 +17,5 @@ Code & Paper:
 
 Advice:
 [writing](http://michaelnielsen.org/blog/six-rules-for-rewriting/)
+
 [writing](https://github.com/mnielsen/notes-on-writing/blob/master/notes_on_writing.md)
