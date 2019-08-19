@@ -4,6 +4,13 @@ Lecture notes:
 
 Papers:
 
+Lecture:
+[recurrent neural networks](https://www.youtube.com/watch?v=6niqTuYFZLQ)
+
+Books:
+Mike and Ike
+http://neuralnetworksanddeeplearning.com
+
 ### Reading list
 Code & Paper:
 
