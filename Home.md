@@ -1,13 +1,13 @@
-###Lecture notes:
+### Lecture notes:
 
 [A Tutorial on Quantum Error Correction Steane](https://www2.physics.ox.ac.uk/sites/default/files/ErrorCorrectionSteane06.pdf)
 
-###Papers:
+### Papers:
 
-###Lecture:
+### Lecture:
 [recurrent neural networks](https://www.youtube.com/watch?v=6niqTuYFZLQ)
 
-###Books:
+### Books:
 Mike and Ike
 
 http://neuralnetworksanddeeplearning.com
