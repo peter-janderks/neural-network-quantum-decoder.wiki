@@ -4,6 +4,14 @@ Lecture notes:
 
 Papers:
 
-Reading list:
+# Reading list
+Code & Paper:
+
+[Deep neural decoders for near term fault-tolerant experiments]
 
 [Neural network decoder for topological color codes with circuit level noise](https://arxiv.org/abs/1804.02926v1)
+[code](https://github.com/baireuthe/neural_network_decoder)
+
+Advice:
+[writing](http://michaelnielsen.org/blog/six-rules-for-rewriting/)
+[writing](https://github.com/mnielsen/notes-on-writing/blob/master/notes_on_writing.md)
