@@ -4,7 +4,7 @@ Lecture notes:
 
 Papers:
 
-# Reading list
+### Reading list
 Code & Paper:
 
 [Deep neural decoders for near term fault-tolerant experiments]
