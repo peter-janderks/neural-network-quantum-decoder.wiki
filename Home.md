@@ -22,7 +22,7 @@ Code & Paper:
 [Neural network decoder for topological color codes with circuit level noise](https://arxiv.org/abs/1804.02926v1)
 [code](https://github.com/baireuthe/neural_network_decoder)
 
-## Advice:
+#Advice:
 [writing](http://michaelnielsen.org/blog/six-rules-for-rewriting/)
 
 [writing](https://github.com/mnielsen/notes-on-writing/blob/master/notes_on_writing.md)
