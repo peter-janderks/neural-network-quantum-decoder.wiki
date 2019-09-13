@@ -26,3 +26,5 @@ Code & Paper:
 [writing](http://michaelnielsen.org/blog/six-rules-for-rewriting/)
 
 [writing](https://github.com/mnielsen/notes-on-writing/blob/master/notes_on_writing.md)
+
+[training neural networks](https://karpathy.github.io/2019/04/25/recipe/)
